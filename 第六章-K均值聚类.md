@@ -58,6 +58,11 @@
 ![6UY%HXJ)U@0D108SBEXV RV](https://user-images.githubusercontent.com/108119644/175803365-1a3ef4b8-90fe-4599-be70-730135febfb1.png)
 ![E_V@5H)YPMT8G}3(0UIAR$V](https://user-images.githubusercontent.com/108119644/175803372-58429e29-273c-49f9-962b-c3feff118077.png)
 ![HER4}}$A2W_P JO_DOKB0HA](https://user-images.githubusercontent.com/108119644/175803379-4063c7bc-09ee-4be1-9d10-d98b6e7b656a.png)
+## 测量聚类质量
+![2ZHRBU@L{U$GG~RD87K~WPC](https://user-images.githubusercontent.com/108119644/175803431-9cf452d3-2bff-4a1e-97da-67900edd3dce.png)
+![RFN3E9Y4MKOCJW2CPB`6 1](https://user-images.githubusercontent.com/108119644/175803444-45a63eb2-5d27-45e5-a9b7-f8b167d875ca.png)
+![KXCZ@TDTJB7ZW27WP)DSQMA](https://user-images.githubusercontent.com/108119644/175803461-49ee7310-ea9e-4ef9-b4f9-bdd974cc128d.png)
+![W3G 0_XZ8LXT`C2{{A9_@6D](https://user-images.githubusercontent.com/108119644/175803471-3ac95480-1ed4-46b0-800d-844d469e664a.png)
 
 
 
